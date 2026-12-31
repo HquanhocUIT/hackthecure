@@ -1,0 +1,135 @@
+1
+00:00:00,700 --> 00:00:02,153
+Imagine you're sixteen.
+
+2
+00:00:02,183 --> 00:00:06,603
+You have seven dollars, twenty minutes for lunch, and a peanut allergy.
+
+3
+00:00:06,633 --> 00:00:08,395
+Which meal would you choose?
+
+4
+00:00:10,000 --> 00:00:17,413
+Health Canada reports that more than six hundred thousand children in Canada have self reported food allergies.
+
+5
+00:00:17,443 --> 00:00:20,670
+A menu can leave important questions unanswered.
+
+6
+00:00:22,000 --> 00:00:31,195
+Canteen Map brings nutrition, prices, and ingredient information together on a map of real places near two Toronto schools.
+
+7
+00:00:33,000 --> 00:00:36,395
+Let's set a peanut alert and a seven dollar budget.
+
+8
+00:00:36,425 --> 00:00:38,634
+The profile stays on this device.
+
+9
+00:00:38,664 --> 00:00:41,795
+I can also choose which nutrients matter to me.
+
+10
+00:00:44,000 --> 00:00:46,250
+Here are the meals within budget.
+
+11
+00:00:46,280 --> 00:00:48,329
+The map updates with the list.
+
+12
+00:00:48,359 --> 00:00:53,895
+The prices in this demo are examples, so I can enter a price I see at the counter.
+
+13
+00:00:56,000 --> 00:00:57,735
+Let's compare two lunches.
+
+14
+00:00:57,765 --> 00:01:02,311
+Look at the serving sizes, then compare protein and fibre per dollar.
+
+15
+00:01:02,341 --> 00:01:04,795
+Which one gives me more for my money?
+
+16
+00:01:07,000 --> 00:01:08,957
+Each meal links to its source.
+
+17
+00:01:08,987 --> 00:01:10,944
+Incomplete data stays visible.
+
+18
+00:01:10,974 --> 00:01:16,520
+If there's a question about an ingredient, I can ask the people who prepared the food.
+
+19
+00:01:19,000 --> 00:01:23,132
+Now imagine the cafeteria is serving something without a label.
+
+20
+00:01:23,162 --> 00:01:24,368
+I'll take a photo.
+
+21
+00:01:24,398 --> 00:01:28,920
+A vision model running in my browser suggests what the dish might be.
+
+22
+00:01:31,000 --> 00:01:32,959
+I can correct the prediction.
+
+23
+00:01:32,989 --> 00:01:38,728
+Once I confirm the dish, the app suggests questions about sauces and shared equipment.
+
+24
+00:01:38,758 --> 00:01:41,645
+A photo can't tell me what's hidden inside.
+
+25
+00:01:44,000 --> 00:01:48,152
+For packaged food, I can scan the label in English or French.
+
+26
+00:01:48,182 --> 00:01:49,299
+Here's a sample.
+
+27
+00:01:49,329 --> 00:01:55,370
+Milk is a listed ingredient, but peanuts are in a separate warning about possible traces.
+
+28
+00:01:57,000 --> 00:02:03,272
+On twenty clear test labels, the scanner matched every expected term and warning category.
+
+29
+00:02:03,302 --> 00:02:09,020
+Blurry images caused serious errors, so low confidence readings prompt a new scan.
+
+30
+00:02:11,000 --> 00:02:18,105
+The Ask Card turns my allergy profile into a question I can show a vendor, in English or French.
+
+31
+00:02:18,135 --> 00:02:21,195
+I can also flag a menu change for review.
+
+32
+00:02:24,000 --> 00:02:28,205
+A student report can help the next person ask a better question.
+
+33
+00:02:28,235 --> 00:02:30,550
+That's the idea behind Canteen Map.
+
+34
+00:02:30,580 --> 00:02:35,045
+Find a lunch you can afford, see the evidence, and know what to ask.
