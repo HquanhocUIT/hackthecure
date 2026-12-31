@@ -10,12 +10,22 @@ type Props = {
   pick: (id: string) => void
   scan: () => void
   hover: string
+  alertLevel: (item: Meal) => number
 }
-export function FoodMap({ school, meals, active, pick, scan, hover }: Props) {
+export function FoodMap({
+  school,
+  meals,
+  active,
+  pick,
+  scan,
+  hover,
+  alertLevel,
+}: Props) {
   const container = useRef<HTMLDivElement>(null)
   const map = useRef<L.Map | null>(null)
   const markers = useRef<L.LayerGroup | null>(null)
   const [errors, setErrors] = useState(false)
+  const [compact, setCompact] = useState(false)
   const reset = () => {
     const s = place(school)
     map.current?.fitBounds(
@@ -35,6 +45,7 @@ export function FoodMap({ school, meals, active, pick, scan, hover }: Props) {
       scrollWheelZoom: true,
     })
     map.current = m
+    m.on('zoomend', () => setCompact(m.getZoom() < 16.35))
     m.attributionControl.setPrefix(false)
     let loaded = false
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -96,13 +107,31 @@ export function FoodMap({ school, meals, active, pick, scan, hover }: Props) {
       campus.bindPopup(
         'Cafeteria menu unavailable. Suggest a dish in Community.',
       )
-    for (const venue of venues) {
+    const visible = venues.filter((v) => meals.some((m) => m.venue === v.id))
+    if (compact && visible.length > 1) {
+      const bounds = L.latLngBounds(visible.map((v) => L.latLng(v.lat, v.lng)))
+      L.marker(bounds.getCenter(), {
+        title: 'Zoom to restaurants',
+        icon: L.divIcon({
+          className: 'cluster',
+          iconSize: [100, 38],
+          html: visible.length + ' venues +',
+        }),
+      })
+        .on('click', () => map.current?.setView(bounds.getCenter(), 17.25))
+        .addTo(layer)
+      return
+    }
+    for (const venue of visible) {
       const items = meals.filter((m) => m.venue === venue.id)
       if (!items.length) continue
+      const alert = Math.max(...items.map(alertLevel))
       const html =
         '<div class="mapPin"><img alt="" src="/food/' +
-        items[0].image +
-        '.jpg"></div><b>' +
+        (items.find((item) => item.image)?.image || '1640777') +
+        '.jpg">' +
+        (alert ? '<em class="alert' + alert + '">!</em>' : '') +
+        '</div><b>' +
         venue.name +
         '</b>'
       const icon = L.divIcon({
@@ -116,14 +145,20 @@ export function FoodMap({ school, meals, active, pick, scan, hover }: Props) {
       })
       L.marker([venue.lat, venue.lng], {
         icon,
-        title: venue.name,
+        title:
+          venue.name +
+          (alert === 2
+            ? ' · Some dishes contain a selected allergen'
+            : alert
+              ? ' · Check menu alerts'
+              : ''),
         alt: 'Show meals from ' + venue.name,
         zIndexOffset: hover === venue.id ? 900 : 0,
       })
         .on('click', () => pick(active === venue.id ? '' : venue.id))
         .addTo(layer)
     }
-  }, [meals, active, pick, hover, school])
+  }, [meals, active, pick, hover, school, compact, alertLevel])
   return (
     <div className="map">
       <div

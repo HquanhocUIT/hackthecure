@@ -1,4 +1,30 @@
 @import 'tailwindcss';
+.cluster {
+  background: #123d32;
+  color: white;
+  border-radius: 24px;
+  font-weight: bold;
+  justify-content: center;
+  box-shadow: 0 3px 8px #123d3233;
+}
+.mapPin em {
+  position: absolute;
+  top: -6px;
+  right: -9px;
+  border-radius: 100%;
+  width: 21px;
+  height: 21px;
+  line-height: 17px;
+  font-weight: 900;
+  font-style: normal;
+  background: #ffcd6b;
+  color: #362600;
+  border: 2px solid white;
+}
+.mapPin em.alert2 {
+  background: #bb3232;
+  color: white;
+}
 :root {
   font-family: 'Plus Jakarta Sans Variable', sans-serif;
   color: #172b25;

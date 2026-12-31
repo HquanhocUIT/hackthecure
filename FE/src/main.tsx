@@ -516,6 +516,7 @@ function App() {
           pick={openVenue}
           scan={() => go('Scan')}
           hover={hover}
+          alertLevel={riskRank}
         />
         <button className="mobileToggle" onClick={() => setMap(!showMap)}>
           {showMap ? (
