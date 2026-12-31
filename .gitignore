@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+.vercel/
+.work/
+*.log
+*.tsbuildinfo
+FE/public/models/
+FE/public/ocr/

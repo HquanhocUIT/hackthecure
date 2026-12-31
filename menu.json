@@ -1,0 +1,569 @@
+[
+  {
+    "id": "roast",
+    "venue": "sub",
+    "name": "Rotisserie Chicken Salad",
+    "image": "2097090",
+    "price": 8.5,
+    "nutrients": {
+      "grams": 358,
+      "calories": 140,
+      "sodium": 340,
+      "carbs": 9,
+      "fibre": 4,
+      "sugars": 5,
+      "protein": 20,
+      "calcium": 4,
+      "iron": 10
+    },
+    "tags": [
+      "Pork-free",
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "mama-burger",
+    "venue": "aw",
+    "name": "Mama Burger",
+    "image": "1639562",
+    "price": 5.99,
+    "nutrients": {
+      "grams": 170.0,
+      "calories": 400.0,
+      "sodium": 870.0,
+      "carbs": 35.0,
+      "fibre": 1.0,
+      "sugars": 7.0,
+      "protein": 20.0,
+      "calcium": 4.0,
+      "iron": 25.0
+    },
+    "tags": [
+      "Pork-free"
+    ],
+    "source": "https://web.aw.ca/api/menu/mama-burger/default",
+    "contains": [
+      "Egg",
+      "Mustard",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Fish",
+      "Milk",
+      "Shellfish",
+      "Sulphites"
+    ],
+    "partial": false
+  },
+  {
+    "id": "chicken",
+    "venue": "sub",
+    "name": "Grilled Chicken Wrap",
+    "image": "461198",
+    "price": 7.95,
+    "nutrients": {
+      "grams": 269,
+      "calories": 510,
+      "sodium": 1080,
+      "carbs": 56,
+      "fibre": 4,
+      "sugars": 4,
+      "protein": 23,
+      "calcium": 10,
+      "iron": 20
+    },
+    "tags": [
+      "Pork-free",
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [
+      "Wheat",
+      "Milk",
+      "Egg"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "veggie",
+    "venue": "sub",
+    "name": "Veggie Delite Salad",
+    "image": "1059905",
+    "price": 5.5,
+    "nutrients": {
+      "grams": 287,
+      "calories": 50,
+      "sodium": 65,
+      "carbs": 9,
+      "fibre": 4,
+      "sugars": 5,
+      "protein": 3,
+      "calcium": 4,
+      "iron": 8
+    },
+    "tags": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "cheeseburger",
+    "venue": "mc",
+    "name": "Cheeseburger",
+    "image": "3616956",
+    "price": 4.29,
+    "nutrients": {},
+    "tags": [],
+    "source": "https://www.mcdonalds.com/ca/en-ca/product/cheeseburger.html",
+    "contains": [
+      "Mustard",
+      "Milk"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "masala-veggie-burger",
+    "venue": "aw",
+    "name": "Masala Veggie Burger",
+    "image": "1251198",
+    "price": 6.49,
+    "nutrients": {
+      "grams": 240.0,
+      "calories": 490.0,
+      "sodium": 890.0,
+      "carbs": 60.0,
+      "fibre": 5.0,
+      "sugars": 6.0,
+      "protein": 15.0,
+      "calcium": 33.0,
+      "iron": 44.0
+    },
+    "tags": [
+      "Vegetarian"
+    ],
+    "source": "https://web.aw.ca/api/menu/masala-veggie-burger/default",
+    "contains": [
+      "Milk",
+      "Mustard",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Egg",
+      "Fish",
+      "Shellfish",
+      "Sulphites",
+      "Tree nuts"
+    ],
+    "partial": false
+  },
+  {
+    "id": "tuna",
+    "venue": "sub",
+    "name": "Tuna Wrap",
+    "image": "1603902",
+    "price": 7.25,
+    "nutrients": {
+      "grams": 265,
+      "calories": 600,
+      "sodium": 1000,
+      "carbs": 55,
+      "fibre": 3,
+      "sugars": 3,
+      "protein": 23,
+      "calcium": 10,
+      "iron": 20
+    },
+    "tags": [
+      "Pork-free",
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [
+      "Fish",
+      "Egg",
+      "Wheat",
+      "Milk"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "teen-burger",
+    "venue": "aw",
+    "name": "Teen Burger",
+    "image": "1639557",
+    "price": 8.49,
+    "nutrients": {
+      "grams": 250.0,
+      "calories": 500.0,
+      "sodium": 910.0,
+      "carbs": 36.0,
+      "fibre": 2.0,
+      "sugars": 8.0,
+      "protein": 27.0,
+      "calcium": 10.0,
+      "iron": 25.0
+    },
+    "tags": [],
+    "source": "https://web.aw.ca/api/menu/teen-burger/default",
+    "contains": [
+      "Egg",
+      "Milk",
+      "Mustard",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Fish",
+      "Shellfish",
+      "Sulphites"
+    ],
+    "partial": false
+  },
+  {
+    "id": "chubby-chicken-burger",
+    "venue": "aw",
+    "name": "Chubby Chicken Burger",
+    "image": "2271107",
+    "price": 7.49,
+    "nutrients": {
+      "grams": 190.0,
+      "calories": 490.0,
+      "sodium": 1100.0,
+      "carbs": 44.0,
+      "fibre": 2.0,
+      "sugars": 4.0,
+      "protein": 21.0,
+      "calcium": 6.0,
+      "iron": 25.0
+    },
+    "tags": [
+      "Beef-free",
+      "Pork-free"
+    ],
+    "source": "https://web.aw.ca/api/menu/chubby-chicken-burger/default",
+    "contains": [
+      "Egg",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Milk",
+      "Mustard",
+      "Sulphites"
+    ],
+    "partial": false
+  },
+  {
+    "id": "crispy-veggie-burger",
+    "venue": "aw",
+    "name": "Crispy Veggie Burger",
+    "image": "1633578",
+    "price": 6.99,
+    "nutrients": {
+      "grams": 240.0,
+      "calories": 570.0,
+      "sodium": 830.0,
+      "carbs": 60.0,
+      "fibre": 5.0,
+      "sugars": 6.0,
+      "protein": 15.0,
+      "calcium": 33.0,
+      "iron": 44.0
+    },
+    "tags": [
+      "Vegetarian"
+    ],
+    "source": "https://web.aw.ca/api/menu/crispy-veggie-burger/default",
+    "contains": [
+      "Egg",
+      "Milk",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Mustard",
+      "Sulphites",
+      "Tree nuts"
+    ],
+    "partial": false
+  },
+  {
+    "id": "aw-plant-based-burger",
+    "venue": "aw",
+    "name": "Plant-Based Burger",
+    "image": "1199957",
+    "price": 8.25,
+    "nutrients": {
+      "grams": 231.0,
+      "calories": 500.0,
+      "sodium": 1260.0,
+      "carbs": 36.0,
+      "fibre": 3.0,
+      "sugars": 16.0,
+      "protein": 21.0,
+      "calcium": 33.0,
+      "iron": 44.0
+    },
+    "tags": [
+      "Vegetarian"
+    ],
+    "source": "https://web.aw.ca/api/menu/aw-plant-based-burger/default",
+    "contains": [
+      "Egg",
+      "Mustard",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Fish",
+      "Milk",
+      "Shellfish",
+      "Sulphites"
+    ],
+    "partial": false
+  },
+  {
+    "id": "fish-sandwich",
+    "venue": "aw",
+    "name": "Fish Sandwich",
+    "image": "2983101",
+    "price": 7.29,
+    "nutrients": {
+      "grams": 220.0,
+      "calories": 600.0,
+      "sodium": 933.0,
+      "carbs": 56.0,
+      "fibre": 2.0,
+      "sugars": 9.0,
+      "protein": 17.0,
+      "calcium": 4.0,
+      "iron": 20.0
+    },
+    "tags": [
+      "Beef-free",
+      "Pork-free"
+    ],
+    "source": "https://web.aw.ca/api/menu/fish-sandwich/default",
+    "contains": [
+      "Egg",
+      "Fish",
+      "Mustard",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Milk",
+      "Peanut",
+      "Sesame",
+      "Shellfish",
+      "Sulphites",
+      "Tree nuts"
+    ],
+    "partial": false
+  },
+  {
+    "id": "cheese-egger",
+    "venue": "aw",
+    "name": "Cheese & Egger",
+    "image": "70497",
+    "price": 4.79,
+    "nutrients": {
+      "grams": 130.0,
+      "calories": 360.0,
+      "sodium": 520.0,
+      "carbs": 30.0,
+      "fibre": 1.0,
+      "sugars": 2.0,
+      "protein": 14.0,
+      "calcium": 15.0,
+      "iron": 25.0
+    },
+    "tags": [
+      "Vegetarian"
+    ],
+    "source": "https://web.aw.ca/api/menu/cheese-egger/default",
+    "contains": [
+      "Egg",
+      "Milk",
+      "Sesame",
+      "Soy",
+      "Wheat"
+    ],
+    "may": [
+      "Sulphites"
+    ],
+    "partial": false
+  },
+  {
+    "id": "veggiep",
+    "venue": "sub",
+    "name": "Veggie Patty Salad",
+    "image": "551997",
+    "price": 7.0,
+    "nutrients": {
+      "grams": 372,
+      "calories": 220,
+      "sodium": 380,
+      "carbs": 26,
+      "fibre": 12,
+      "sugars": 7,
+      "protein": 9,
+      "calcium": 6,
+      "iron": 20
+    },
+    "tags": [
+      "Vegetarian"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "blackforest",
+    "venue": "sub",
+    "name": "Black Forest Ham Wrap",
+    "image": "4877838",
+    "price": 6.75,
+    "nutrients": {
+      "grams": 259,
+      "calories": 520,
+      "sodium": 1170,
+      "carbs": 58,
+      "fibre": 3,
+      "sugars": 4,
+      "protein": 19,
+      "calcium": 10,
+      "iron": 20
+    },
+    "tags": [
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [
+      "Wheat",
+      "Milk",
+      "Egg"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "steak",
+    "venue": "sub",
+    "name": "Steak & Cheese Wrap",
+    "image": "6608664",
+    "price": 8.95,
+    "nutrients": {
+      "grams": 276,
+      "calories": 570,
+      "sodium": 1280,
+      "carbs": 58,
+      "fibre": 3,
+      "sugars": 5,
+      "protein": 25,
+      "calcium": 10,
+      "iron": 25
+    },
+    "tags": [
+      "Pork-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [
+      "Wheat",
+      "Milk",
+      "Egg"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "turkey",
+    "venue": "sub",
+    "name": "Turkey Breast Salad",
+    "image": "1211887",
+    "price": 8.25,
+    "nutrients": {
+      "grams": 347,
+      "calories": 120,
+      "sodium": 560,
+      "carbs": 13,
+      "fibre": 4,
+      "sugars": 6,
+      "protein": 12,
+      "calcium": 4,
+      "iron": 10
+    },
+    "tags": [
+      "Pork-free",
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "tunasalad",
+    "venue": "sub",
+    "name": "Tuna Salad",
+    "image": "1640777",
+    "price": 8.45,
+    "nutrients": {
+      "grams": 362,
+      "calories": 310,
+      "sodium": 400,
+      "carbs": 10,
+      "fibre": 4,
+      "sugars": 5,
+      "protein": 15,
+      "calcium": 4,
+      "iron": 10
+    },
+    "tags": [
+      "Pork-free",
+      "Beef-free"
+    ],
+    "source": "https://media.subway.com/dam/urn:aaid:aem:261b4b3a-2da3-43c5-a5f6-77b529ebf134/original/as/CAN_Nutrition_ENG_9-16-26.pdf",
+    "contains": [
+      "Fish",
+      "Egg"
+    ],
+    "may": [],
+    "partial": true
+  },
+  {
+    "id": "hamburger",
+    "venue": "mc",
+    "name": "Hamburger",
+    "image": "1556688",
+    "price": 3.49,
+    "nutrients": {},
+    "tags": [],
+    "source": "https://www.mcdonalds.com/ca/en-ca/product/hamburger.html",
+    "contains": [
+      "Mustard"
+    ],
+    "may": [],
+    "partial": true
+  }
+]
