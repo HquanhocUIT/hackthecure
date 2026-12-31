@@ -25,8 +25,6 @@ app.set('trust proxy', 1)
 app.use(
   cors({
     origin: [
-      'https://canteenmap.vercel.app',
-      'https://canteenmap-ai.vercel.app',
       'https://canteenmap-toronto.vercel.app',
       'http://localhost:5173',
       'http://127.0.0.1:5173',

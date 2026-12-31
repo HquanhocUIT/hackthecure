@@ -1,0 +1,555 @@
+[
+  {
+    "variant": 0,
+    "i": 0,
+    "text": "Ingredients: Milk, wheat\nMay contain Peanuts\n",
+    "confidence": 95,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Milk",
+      "Wheat"
+    ],
+    "may": [
+      "Peanut"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 1,
+    "text": "Ingredients: Egg, salt\nMay contain Tree nuts\n",
+    "confidence": 95,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg"
+    ],
+    "may": [
+      "Tree nuts"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 2,
+    "text": "Ingredients: Mustard, soy\nMay contain Sesame\n",
+    "confidence": 95,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Soy",
+      "Mustard"
+    ],
+    "may": [
+      "Sesame"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 3,
+    "text": "Ingredients: Salmon, rice\nMay contain Shrimp\n",
+    "confidence": 95,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish"
+    ],
+    "may": [
+      "Shellfish"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 4,
+    "text": "Ingredients: Milk, sugar\nMay contain Sulphites\n",
+    "confidence": 94,
+    "direct": [
+      "Milk"
+    ],
+    "possible": [
+      "Sulphites"
+    ],
+    "found": [
+      "Milk"
+    ],
+    "may": [
+      "Sulphites"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 5,
+    "text": "Ingrédients : Lait, blé\nPeut contenir arachides\n",
+    "confidence": 91,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Milk",
+      "Wheat"
+    ],
+    "may": [
+      "Peanut"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 6,
+    "text": "Ingrédients : Oeufs, sucre\nPeut contenir noix\n",
+    "confidence": 91,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg"
+    ],
+    "may": [
+      "Tree nuts"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 7,
+    "text": "Ingrédients : Moutarde, soja\nPeut contenir sésame\n",
+    "confidence": 91,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Soy",
+      "Mustard"
+    ],
+    "may": [
+      "Sesame"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 8,
+    "text": "Ingrédients : Thon, riz\nPeut contenir crevettes\n",
+    "confidence": 92,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish"
+    ],
+    "may": [
+      "Shellfish"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 0,
+    "i": 9,
+    "text": "Ingrédients : Riz, eau\n",
+    "confidence": 93,
+    "direct": [],
+    "possible": [],
+    "found": [],
+    "may": [],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 0,
+    "text": "Ingredients: Milk, wheat\nMay contain\nPeanuts\n",
+    "confidence": 95,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Milk",
+      "Wheat"
+    ],
+    "may": [
+      "Peanut"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 1,
+    "text": "Ingredients: Egg, salt\nMay contain\nTree nuts\n",
+    "confidence": 95,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg"
+    ],
+    "may": [
+      "Tree nuts"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 2,
+    "text": "Ingredients: Mustard, soy\nMay contain\nSesame\n",
+    "confidence": 95,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Soy",
+      "Mustard"
+    ],
+    "may": [
+      "Sesame"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 3,
+    "text": "Ingredients: Salmon, rice\nMay contain\nShrimp\n",
+    "confidence": 95,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish"
+    ],
+    "may": [
+      "Shellfish"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 4,
+    "text": "Ingredients: Milk, sugar\nMay contain\nSulphites\n",
+    "confidence": 95,
+    "direct": [
+      "Milk"
+    ],
+    "possible": [
+      "Sulphites"
+    ],
+    "found": [
+      "Milk"
+    ],
+    "may": [
+      "Sulphites"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 5,
+    "text": "Ingrédients : Lait, blé\nPeut contenir\narachides\n",
+    "confidence": 91,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Milk",
+      "Wheat"
+    ],
+    "may": [
+      "Peanut"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 6,
+    "text": "Ingrédients : Oeufs, sucre\nPeut contenir\nnoix\n",
+    "confidence": 91,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg"
+    ],
+    "may": [
+      "Tree nuts"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 7,
+    "text": "Ingrédients : Moutarde, soja\nPeut contenir\nsésame\n",
+    "confidence": 91,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Soy",
+      "Mustard"
+    ],
+    "may": [
+      "Sesame"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 8,
+    "text": "Ingrédients : Thon, riz\nPeut contenir\ncrevettes\n",
+    "confidence": 93,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish"
+    ],
+    "may": [
+      "Shellfish"
+    ],
+    "pass": true
+  },
+  {
+    "variant": 1,
+    "i": 9,
+    "text": "Ingrédients : Riz, eau\n",
+    "confidence": 92,
+    "direct": [],
+    "possible": [],
+    "found": [],
+    "may": [],
+    "pass": true
+  },
+  {
+    "variant": 2,
+    "i": 0,
+    "text": "Ingrechents Mik wheat\nMay contan Peanuts\n",
+    "confidence": 74,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Wheat",
+      "Peanut"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 1,
+    "text": "Ingredients Egg. sat\nMay contan Tree nuts\n",
+    "confidence": 77,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg",
+      "Tree nuts"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 2,
+    "text": "ingrecdents Mustard soy\nMay contan Sesame\n",
+    "confidence": 84,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Soy",
+      "Mustard",
+      "Sesame"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 3,
+    "text": "ingredents Salmon nce\nMay contan Shrimp\n",
+    "confidence": 63,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish",
+      "Shellfish"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 4,
+    "text": "ingrecdents Mik sugar\nMay contain Suiphtes\n",
+    "confidence": 59,
+    "direct": [
+      "Milk"
+    ],
+    "possible": [
+      "Sulphites"
+    ],
+    "found": [],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 5,
+    "text": "ingrédients Lat bie\nPeut conten arachides\n",
+    "confidence": 69,
+    "direct": [
+      "Milk",
+      "Wheat"
+    ],
+    "possible": [
+      "Peanut"
+    ],
+    "found": [
+      "Peanut"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 6,
+    "text": "ingrédients Oeufs sucre\nPeut conteru nou\n",
+    "confidence": 79,
+    "direct": [
+      "Egg"
+    ],
+    "possible": [
+      "Tree nuts"
+    ],
+    "found": [
+      "Egg"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 7,
+    "text": "ingrecdents Moutarde sou\nPeut conteru sésame\n",
+    "confidence": 75,
+    "direct": [
+      "Mustard",
+      "Soy"
+    ],
+    "possible": [
+      "Sesame"
+    ],
+    "found": [
+      "Mustard",
+      "Sesame"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 8,
+    "text": "ingrédients : Thon, riz\nPeut conteru crevettes\n",
+    "confidence": 84,
+    "direct": [
+      "Fish"
+    ],
+    "possible": [
+      "Shellfish"
+    ],
+    "found": [
+      "Fish",
+      "Shellfish"
+    ],
+    "may": [],
+    "pass": false
+  },
+  {
+    "variant": 2,
+    "i": 9,
+    "text": "Ingredients Riz eau\n",
+    "confidence": 61,
+    "direct": [],
+    "possible": [],
+    "found": [],
+    "may": [],
+    "pass": true
+  }
+]
