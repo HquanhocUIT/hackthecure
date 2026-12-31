@@ -1,1 +1,26 @@
-{"name":"canteenmap-api","private":true,"type":"module","engines":{"node":"24.x"},"scripts":{"start":"node src/server.ts","test":"node --test tests/*.test.ts","check":"tsc --noEmit"},"dependencies":{"@types/cors":"^2.8.19","@types/express":"^5.0.6","@types/node":"^26.6.12","@types/pg":"^8.23.1","cors":"^2.8.6","drizzle-orm":"^0.45.4","express":"^5.3.0","express-rate-limit":"^8.7.6","pg":"^8.23.1","typescript":"5.9","zod":"^4.6.7"}}
+{
+  "name": "canteenmap-api",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test tests/*.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "cors": "^2.8.6",
+    "drizzle-orm": "^0.45.4",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "pg": "^8.23.1",
+    "typescript": "5.9",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,1 @@
+{"framework":null,"installCommand":"npm ci --prefix FE","buildCommand":"npm --prefix FE run assets && npm --prefix FE run build","outputDirectory":"FE/dist"}
